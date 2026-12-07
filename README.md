@@ -39,6 +39,7 @@
 
 ## 正在做
 
+- **[qq-agent-hub](https://github.com/SuRanHF/qq-agent-hub)** — 开源多 Bot QQ Agent 中枢（OneBot v11 · 微内核 + 6 个可选插件），内置分条/心情/每日日记等拟人化聊天套件，支持 OpenAI 兼容接口、Claude / Codex / Gemini CLI 与 DSH 桌面端。
 - **[dsh-gui-turn](https://github.com/SuRanHF/dsh-gui-turn)** — DeepSeek Harness 桌面端的本地回环 HTTP 桥接插件。支持外部进程按轮次触发完整 Agent 执行，独立配置人设、挂载 MCP 服务与 fail-closed 工具白名单。
 - **[LumiIris Studio（璃瞳）](https://github.com/SuRanHF/lumiiris-releases)** — 桌面端与移动端架构严格隔离的独立软件发行体系与自动更新通道。
 
@@ -46,6 +47,7 @@
 
 | 项目 | 一句话 | 方向 | 入口 |
 | :--- | :--- | :--- | :--- |
+| **qq-agent-hub** | 模块化多 Bot QQ Agent 中枢（OneBot v11 + 6 可选插件 + 多模型引擎） | AI Agent / QQ Bot | [查看 ↗](https://github.com/SuRanHF/qq-agent-hub) |
 | **dsh-gui-turn** | 通过本地回环 HTTP 从任意进程触发 DSH Agent 轮次 | AI Agent / MCP | [查看 ↗](https://github.com/SuRanHF/dsh-gui-turn) |
 | **lumiiris-releases** | LumiIris Studio（璃瞳）正式版发行与自动更新清单 | Release / Mobile | [查看 ↗](https://github.com/SuRanHF/lumiiris-releases) |
 | **lumiiris-desktop-releases** | 璃瞳桌面端独立发行仓库（与移动端隔离） | Desktop | [查看 ↗](https://github.com/SuRanHF/lumiiris-desktop-releases) |
