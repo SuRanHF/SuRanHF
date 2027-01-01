@@ -3,9 +3,9 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=E6EDF3&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+SuRanHF;AI+Agent+(DSH+%C2%B7+MCP)+%C2%B7+LumiIris+%E7%92%83%E7%9E%B3;%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E5%87%BA%E6%9D%A5" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=1F2328&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+SuRanHF;AI+Agent+(DSH+%C2%B7+MCP)+%C2%B7+LumiIris+%E7%92%83%E7%9E%B3;%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E5%87%BA%E6%9D%A5" />
-      <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=1F2328&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+SuRanHF;AI+Agent+(DSH+%C2%B7+MCP)+%C2%B7+LumiIris+%E7%92%83%E7%9E%B3;%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E5%87%BA%E6%9D%A5" alt="Typing SVG" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=E6EDF3&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+SuRanHF;Android+%C2%B7+System+Porting+%C2%B7+AI+Tools;suran.beer+%C2%B7+%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E5%87%BA%E6%9D%A5" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=1F2328&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+SuRanHF;Android+%C2%B7+System+Porting+%C2%B7+AI+Tools;suran.beer+%C2%B7+%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E5%87%BA%E6%9D%A5" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=1F2328&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+SuRanHF;Android+%C2%B7+System+Porting+%C2%B7+AI+Tools;suran.beer+%C2%B7+%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E5%87%BA%E6%9D%A5" alt="Typing SVG" />
     </picture>
   </a>
 </p>
@@ -15,18 +15,19 @@
 <table>
   <tr>
     <td width="74%" valign="top">
-      <h3>SuRanHF</h3>
+      <h3>SuRanHF · 苏冉</h3>
       <p>
-        <strong>AI Agent 插件 · 璃瞳 LumiIris 独立开发者</strong>
+        <strong>独立开发者 · Android / 底层系统移植 / AI 工具</strong>
       </p>
       <p>
-        主要折腾两件事：给 AI Agent 写好用的本地桥梁与工具生态（DeepSeek Harness / MCP），以及打磨自己想用的跨端软件（LumiIris 璃瞳）。日常也写 Java / Android、Python、深度学习和 C/C++。
+        日常折腾三件事：写自己天天在用的跨端软件（璃瞳 LumiIris、岛韵 IslandMusic、GeoShift），给骁龙平板裸机移植 UEFI / UniXNU（iPadOS 27），以及开发 AI Agent 本地工具链（DeepSeek Harness / MCP / QQ Agent）。
       </p>
       <p>
-        这里放的项目没有多余装饰，能跑起来、自己天天在用就是标准。
+        所有公开软件下载与技术文章已统一收拢至个人主页：<a href="https://suran.beer"><strong>suran.beer</strong></a>
       </p>
       <p>
-        <a href="https://github.com/SuRanHF">GitHub</a> ·
+        <a href="https://suran.beer">个人主页 &amp; 软件下载</a> ·
+        <a href="https://suranned.cn">星流读者</a> ·
         <a href="https://github.com/SuRanHF?tab=repositories">Repositories</a> ·
         <a href="https://github.com/SuRanHF?tab=stars">Stars</a>
       </p>
@@ -37,36 +38,30 @@
   </tr>
 </table>
 
-## 正在做
+## 代表项目
 
-- **[qq-agent-hub](https://github.com/SuRanHF/qq-agent-hub)** — 开源多 Bot QQ Agent 中枢（OneBot v11 · 微内核 + 6 个可选插件），内置分条/心情/每日日记等拟人化聊天套件，支持 OpenAI 兼容接口、Claude / Codex / Gemini CLI 与 DSH 桌面端。
-- **[dsh-gui-turn](https://github.com/SuRanHF/dsh-gui-turn)** — DeepSeek Harness 桌面端的本地回环 HTTP 桥接插件。支持外部进程按轮次触发完整 Agent 执行，独立配置人设、挂载 MCP 服务与 fail-closed 工具白名单。
-- **[LumiIris Studio（璃瞳）](https://github.com/SuRanHF/lumiiris-releases)** — 桌面端与移动端架构严格隔离的独立软件发行体系与自动更新通道。
-
-## 代表作
-
-| 项目 | 一句话 | 方向 | 入口 |
+| 项目 | 简介 | 方向 | 入口 |
 | :--- | :--- | :--- | :--- |
-| **qq-agent-hub** | 模块化多 Bot QQ Agent 中枢（OneBot v11 + 6 可选插件 + 多模型引擎） | AI Agent / QQ Bot | [查看 ↗](https://github.com/SuRanHF/qq-agent-hub) |
-| **dsh-gui-turn** | 通过本地回环 HTTP 从任意进程触发 DSH Agent 轮次 | AI Agent / MCP | [查看 ↗](https://github.com/SuRanHF/dsh-gui-turn) |
-| **lumiiris-releases** | LumiIris Studio（璃瞳）正式版发行与自动更新清单 | Release / Mobile | [查看 ↗](https://github.com/SuRanHF/lumiiris-releases) |
-| **lumiiris-desktop-releases** | 璃瞳桌面端独立发行仓库（与移动端隔离） | Desktop | [查看 ↗](https://github.com/SuRanHF/lumiiris-desktop-releases) |
+| **[GeoShift](https://github.com/SuRanHF/GeoShift)** | 免 LSPosed 的 KernelSU / Magisk Zygisk 系统级虚拟定位工具（Android 11–16 · Miuix） | Android / Zygisk | [Release ↗](https://github.com/SuRanHF/GeoShift/releases/latest) |
+| **[UniXNU-muyu](https://github.com/SuRanHF/UniXNU-muyu)** | 小米平板 7 Pro (`muyu` / SM8635 / Adreno 735) 裸机移植 iPadOS 27 &amp; macOS | 系统移植 / ARM64 | [查看 ↗](https://github.com/SuRanHF/UniXNU-muyu/tree/ipados-27.0.1-gpu) |
+| **[璃瞳 · LumiIris（手机版）](https://github.com/SuRanHF/lumiiris-studio)** | 开源 BJD 眼珠 1:1 物理毫米排版、智能拆图与分层 PSD 工具（Kotlin + Compose） | Android | [Release ↗](https://github.com/SuRanHF/lumiiris-studio/releases/latest) |
+| **[璃瞳 · LumiIris（桌面版）](https://github.com/SuRanHF/lumiiris-desktop)** | Windows 眼珠高精度毫米排版、快速批排与真 CMYK/8 PSD 工作台（.NET 10 + SkiaSharp） | Windows | [Release ↗](https://github.com/SuRanHF/lumiiris-desktop/releases/latest) |
+| **[星流读者](https://github.com/SuRanHF/star-stream-reader)** | 受《全知读者视角》启发的多人联机开放世界文字 RPG（全服共享世界线） | Web / RPG | [在线游玩 ↗](https://play.suranned.cn) |
+| **[qq-agent-hub](https://github.com/SuRanHF/qq-agent-hub)** | 模块化多 Bot QQ Agent 中枢（OneBot v11 + 6 可选插件 + 多模型 CLI/API） | AI Agent | [Release ↗](https://github.com/SuRanHF/qq-agent-hub/releases/latest) |
+| **[dsh-gui-turn](https://github.com/SuRanHF/dsh-gui-turn)** | DeepSeek Harness 桌面端本地回环 HTTP 桥接插件（独立人设 + MCP + 白名单） | AI Agent / MCP | [Release ↗](https://github.com/SuRanHF/dsh-gui-turn/releases/latest) |
 
-## 更多
+> 更多完整软件（含 **岛韵 IslandMusic**、**璃瞳排单 LumiOrder**、**背屏桌宠**、**Edge 扩展工具** 等直链下载）请访问 **[https://suran.beer](https://suran.beer)**。
+
+## 技术栈
 
 <details>
-<summary><strong>技术栈与其他仓库</strong></summary>
+<summary><strong>技术栈与开源贡献轨迹</strong></summary>
 <br />
 
-- **AI Agent & 客户端**：JavaScript · Electron · Cordis · MCP · HTTP API · Java · Android / LSPosed
-- **机器学习 & 通用开发**：Python 3.12 · PyTorch · TensorFlow · Scikit-Learn · OpenCV · Django · PyQt · C / C++ · Bash
-- **数据 & 工程基建**：Docker · PostgreSQL · MySQL · SQLite · Git / GitHub Actions
-- **其他仓库**：[lumiiris-test-releases](https://github.com/SuRanHF/lumiiris-test-releases)（璃瞳 Beta 内测通道）· [LSPosed](https://github.com/SuRanHF/LSPosed)（Android 框架生态）
+- **移动与桌面**：Kotlin · Jetpack Compose · MIUIX · C/C++ (Zygisk / LSPlant) · .NET 10 · React · TypeScript · Rust
+- **后端与运维**：Spring Boot · Node.js · Python · PostgreSQL · MySQL · Redis · Caddy · WebRTC
+- **系统与 AI**：ARM64 / UEFI / UniXNU · ComfyUI · Ollama · DeepSeek Harness · MCP
 
-</details>
-
-<details>
-<summary><strong>开源贡献轨迹（自动更新）</strong></summary>
 <br />
 
 <picture>
@@ -83,4 +78,4 @@
 
 ---
 
-<sub>SuRanHF · Code &amp; Anime</sub>
+<sub>SuRanHF · <a href="https://suran.beer">suran.beer</a></sub>
